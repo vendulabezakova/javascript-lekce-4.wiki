@@ -1,0 +1,1 @@
+Povinné úkoly jsou úplně nahoře v dokumentu, dole jsou poznámky a cvičení z lekce (okomentováno pro přehlednost). :-)
